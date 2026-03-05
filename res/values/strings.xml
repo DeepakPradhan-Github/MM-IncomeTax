@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Hello World!</string>
+    <string name="app_name">MM-IncomeTax</string>
+    <string-array name="gender">
+    	<item>Select Gender</item>
+    	<item>Male</item>
+		<item>Female</item>
+	</string-array> 
+</resources>

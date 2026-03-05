@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/quickHLVLayout1"
+    android:background="@drawable/bgimage" 
+    android:layout_width="fill_parent" 
+    android:layout_height="fill_parent" 
+    android:orientation="vertical">
+    
+    <TextView android:text="QuickHLV"  	
+    	android:id="@+id/qplanNameTextLabel"   
+    	android:layout_width="fill_parent"  
+    	android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textStyle="bold">
+    </TextView>
+    
+    <ScrollView android:layout_height="fill_parent" 
+   		android:layout_width="fill_parent" 
+   		android:id="@+id/scroller" 
+   		android:padding="5dip">
+    	
+    	<LinearLayout android:id="@+id/quickHLVLayout2" 
+       		android:orientation="vertical" 
+       		android:layout_width="fill_parent" 
+       		android:layout_height="fill_parent">
+       		
+    		<TextView android:text="Name" 
+    			android:textSize="18sp" 
+    			android:textColor="#000000"
+    			android:id="@+id/qnameTextLabel"
+    		 	android:layout_width="wrap_content" 
+    		 	android:layout_height="wrap_content">
+    		</TextView>
+    		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content" 
+	    		android:id="@+id/qnameEditField"
+	    		android:textSize="18sp" 
+	    		android:maxLength="32" 
+				android:inputType="textPersonName">
+    			<requestFocus></requestFocus>
+    		</EditText>	
+    		
+    		<TextView android:text="Gender"
+    			android:textColor="#000000" 
+    			android:textSize="18sp"
+    			android:id="@+id/qgenderTextLabel"
+    		 	android:layout_width="wrap_content" 
+    		 	android:layout_height="wrap_content">
+    		</TextView>
+    		<Spinner android:focusable="true"
+            	android:focusableInTouchMode="true"
+    			android:layout_width="fill_parent"	    		
+	    		android:layout_height="wrap_content"
+	    		android:id="@+id/qgenderSpinner"
+	    		android:textSize="18sp" 
+	    		android:entries="@array/gender">
+    		</Spinner>
+    		
+    		<TextView android:text="Present Age" 
+	    		android:id="@+id/qpresentAgeLabel"
+	    		android:textSize="18sp" 
+	    		android:textColor="#000000" 
+	    		android:layout_width="wrap_content" 
+	    		android:layout_height="wrap_content">
+    		</TextView>
+    		<EditText android:layout_width="fill_parent"
+	    		android:layout_height="wrap_content" 
+	    		android:textSize="18sp" 
+	    		android:id="@+id/qpresentAgeEditLabel" 
+	    		android:inputType="number"
+	    		android:maxLength="2">
+    		 </EditText>
+    		 
+    		<TextView android:text="Retirement Age"
+				android:id="@+id/qretirementAgeLabel" 
+				android:textSize="18sp" 
+				android:textColor="#000000"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content">
+			</TextView>
+    		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content"
+	    		android:textSize="18sp" 
+	    		android:id="@+id/qretirementEditLabel" 
+	    		android:inputType="number"
+	    		android:maxLength="2">
+    		 </EditText>
+    		 
+    		<TextView android:text="Family Expenses" 
+	    		android:id="@+id/qfamilyExpLabel" 
+	    		android:textSize="18sp" 
+				android:textColor="#000000"
+	    		android:layout_width="wrap_content" 
+	    		android:layout_height="wrap_content">
+    		</TextView>
+    		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content" 
+	    		android:id="@+id/qfamilyExpEditField" 
+	    		android:textSize="18sp" 
+	    		android:inputType="numberDecimal"
+	    		android:maxLength="10">
+    		</EditText>
+    		
+    		<TextView android:text="Existing Liquidable Savings" 
+	    		android:id="@+id/qexistingLiquidableSavingsTextLabel" 
+	    		android:textSize="18sp" 
+				android:textColor="#000000"
+	    		android:layout_width="wrap_content" 
+	    		android:layout_height="wrap_content">
+    		</TextView>
+       		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content" 
+	    		android:id="@+id/qexistingLiquidableSavingsEditField" 
+	    		android:textSize="18sp" 
+	    		android:inputType="numberDecimal"
+	    		android:maxLength="10">
+    		</EditText>
+    		
+    		<TextView android:text="Existing Life Cover" 
+	    		android:id="@+id/qexistingLifeCoverTextLabel" 
+	    		android:textSize="18sp" 
+				android:textColor="#000000"
+	    		android:layout_width="wrap_content" 
+	    		android:layout_height="wrap_content">
+    		</TextView>
+       		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content" 
+	    		android:id="@+id/qexistingLifeCoverEditField" 
+	    		android:textSize="18sp" 
+	    		android:inputType="numberDecimal"
+	    		android:maxLength="10">
+    		</EditText>
+       		<CheckBox android:text="Include What If Analysis?" 
+	       		android:id="@+id/qcheckBoxAnalysis" 
+	       		android:textSize="18sp" 
+				android:textColor="#000000"
+	       		android:layout_width="wrap_content" 
+	       		android:layout_height="wrap_content">
+       		</CheckBox>
+       		<TextView android:text="Cash Provision" 
+	    		android:id="@+id/qcashProvisionTextLabel" 
+	    		android:textSize="18sp" 
+				android:textColor="#000000"
+	    		android:layout_width="wrap_content" 
+	    		android:layout_height="wrap_content">
+    		</TextView>
+       		<EditText android:layout_width="fill_parent" 
+	    		android:layout_height="wrap_content" 
+	    		android:id="@+id/qcashProvisionEditField" 
+	    		android:textSize="18sp" 
+	    		android:inputType="numberDecimal"
+	    		android:maxLength="10">
+    		</EditText>
+				
+   			
+       		<Button android:text="Calculate" 
+	   			android:id="@+id/qbuttonCal" 
+	   			android:textSize="18sp"	
+				android:textColor="#000000"
+	   			android:layout_width="100dp"
+				android:layout_height="50dp"
+	   			android:layout_gravity="center"
+	   			android:textStyle="bold"
+	   			android:background="@drawable/cool_small_button">
+	   			</Button> 
+    	</LinearLayout>
+    </ScrollView>
+ </LinearLayout>
